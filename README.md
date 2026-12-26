@@ -5,13 +5,13 @@ This component computes the transfer function and generates the logarithmic magn
 ## 📊 Visual Output
 
 The script outputs a precise high-resolution frequency domain layout:
-* **Phase 3 (Bode Diagram of the Equivalent Node-Instrumentation Filter):** Renders a continuous magenta transfer curve across a broad logarithmic frequency span (from \(1 \text{ Hz}\) to \(100 \text{ MHz}\)). 
-* **Key Reference Anchors:** Superimposes a vertical dashed indicator marking the exact mathematical cutoff threshold (\(f_c = 28.62 \text{ kHz}\)) and a horizontal dotted line validating the characteristic \(-3 \text{ dB}\) signal attenuation drop.
+* **Phase 3 (Bode Diagram of the Equivalent Node-Instrumentation Filter):** Renders a continuous magenta transfer curve across a broad logarithmic frequency span (from $1 \text{Hz}$ to $100 \text{MHz}$). 
+* **Key Reference Anchors:** Superimposes a vertical dashed indicator marking the exact mathematical cutoff threshold $\(f_c = 28.62 \text{ kHz}\)$ and a horizontal dotted line validating the characteristic $-3 \text{dB}$ signal attenuation drop.
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Evaluates the filter's transfer magnitude profile derived from the unified node capacitance (\(5.56 \text{ pF}\)) direct load boundary working against the oscilloscope internal impedance constraint (\(1 \text{ M}\Omega\)):
-  \[H(j\omega) = \frac{R_{\text{load}} \cdot C_{\text{total}} \cdot \omega}{\sqrt{1 + (R_{\text{load}} \cdot C_{\text{total}} \cdot \omega)^2}}\]
+* **Mathematical Foundations:** Evaluates the filter's transfer magnitude profile derived from the unified node capacitance (\(5.56 \text{ pF}\)) direct load boundary working against the oscilloscope internal impedance constraint $\(1 \text{ M}\Omega\)$:
+  $\[H(j\omega) = \frac{R_{\text{load}} \cdot C_{\text{total}} \cdot \omega}{\sqrt{1 + (R_{\text{load}} \cdot C_{\text{total}} \cdot \omega)^2}}\]$
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Employs logarithmic base spacing bounds (`np.logspace`) and semilogarithmic plotting axes (`ax.semilogx`) to handle immense multi-decade frequency ranges cleanly.
 
