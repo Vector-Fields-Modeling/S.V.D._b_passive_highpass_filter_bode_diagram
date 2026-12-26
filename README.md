@@ -10,8 +10,8 @@ The script outputs a precise high-resolution frequency domain layout:
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Evaluates the filter's transfer magnitude profile derived from the unified node capacitance (\(5.56 \text{ pF}\)) direct load boundary working against the oscilloscope internal impedance constraint $\(1 \text{ M}\Omega\)$:
-  $\[H(j\omega) = \frac{R_{\text{load}} \cdot C_{\text{total}} \cdot \omega}{\sqrt{1 + (R_{\text{load}} \cdot C_{\text{total}} \cdot \omega)^2}}\]$
+* **Mathematical Foundations:** Evaluates the filter's transfer magnitude profile derived from the unified node capacitance $\(5.56 \text{ pF}\)$ direct load boundary working against the oscilloscope internal impedance constraint $\(1 \text{ M}\Omega\)$:
+  $H(j\omega) = \frac{R_{\text{load}} \cdot C_{\text{total}} \cdot \omega}{\sqrt{1 + (R_{\text{load}} \cdot C_{\text{total}} \cdot \omega)^2}}$
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Employs logarithmic base spacing bounds (`np.logspace`) and semilogarithmic plotting axes (`ax.semilogx`) to handle immense multi-decade frequency ranges cleanly.
 
